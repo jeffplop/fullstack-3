@@ -1,0 +1,28 @@
+<section class="view-content auth-view">
+    <div class="glass-panel form-container">
+        <div class="tab-headers">
+            <button class="tab-btn active" id="tab-login">Iniciar Sesión</button>
+            <button class="tab-btn" id="tab-register">Crear Cuenta</button>
+        </div>
+        
+        <form id="form-login" class="auth-form active">
+            <div class="avatar-placeholder"><i class="fa-solid fa-circle-user"></i></div>
+            <div class="input-group"><i class="fa-solid fa-envelope"></i><input type="email" id="login-correo" placeholder="Correo" required></div>
+            <div class="input-group"><i class="fa-solid fa-lock"></i><input type="password" id="login-password" placeholder="Contraseña" required></div>
+            <button type="submit" class="btn-primary">Entrar</button>
+        </form>
+
+        <form id="form-register" class="auth-form" style="display:none;">
+            <div class="role-selector">
+                <label><input type="radio" name="rol" value="cliente" checked> Soy Conductor</label>
+                <label><input type="radio" name="rol" value="arrendador"> Tengo un Espacio</label>
+            </div>
+            <div class="input-group"><i class="fa-solid fa-user"></i><input type="text" id="reg-nombre" placeholder="Nombre Completo" required></div>
+            <div class="input-group"><i class="fa-solid fa-id-card"></i><input type="text" id="reg-rut" placeholder="RUT" required></div>
+            <div class="input-group"><i class="fa-solid fa-car-side"></i><input type="text" id="reg-patente" placeholder="Patente Vehículo (Opcional)"></div>
+            <div class="input-group"><i class="fa-solid fa-envelope"></i><input type="email" id="reg-correo" placeholder="Correo" required></div>
+            <div class="input-group"><i class="fa-solid fa-lock"></i><input type="password" id="reg-password" placeholder="Contraseña" required></div>
+            <button type="submit" class="btn-primary">Registrarme</button>
+        </form>
+    </div>
+</section>

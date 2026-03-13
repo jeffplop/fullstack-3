@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compartiendo Espacio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo-container">
+                <i class="fa-solid fa-square-parking logo-icon"></i>
+                <h2>Compartiendo<span>Espacio</span></h2>
+            </div>
+
+            <nav class="nav-menu">
+                <button data-link="map" class="nav-btn active"><i class="fa-solid fa-map-location-dot"></i> Búsqueda y Mapa</button>
+                <button data-link="support" class="nav-btn"><i class="fa-solid fa-envelope"></i> Soporte y Contacto</button>
+                <button data-link="user" class="nav-btn auth-required" style="display:none;"><i class="fa-solid fa-car"></i> Mi Perfil</button>
+            </nav>
+
+            <div class="user-menu">
+                <div id="auth-menu">
+                    <button data-link="auth" class="btn-outline"><i class="fa-solid fa-user"></i> Ingresar / Registro</button>
+                </div>
+                <button id="btn-logout" class="btn-outline" style="display:none; margin-top: 10px; border-color: var(--status-red); color: var(--status-red);">
+                    <i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión
+                </button>
+            </div>
+            
+            <div class="footer-mini">
+                <p>Compartiendo Espacio © 2026</p>
+            </div>
+        </aside>
+
+        <main class="main-content" id="app-root"></main>
+    </div>
+    <div id="toast-container"></div>
+    
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

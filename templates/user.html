@@ -1,0 +1,39 @@
+<section class="view-content dashboard-view" style="padding: 2rem; max-width: 900px; margin: 0 auto; width: 100%;">
+    <div class="dashboard-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h2>Gestión de Cuenta</h2>
+        <span id="user-role-badge" class="badge-beta">Cargando Rol...</span>
+    </div>
+
+    <div class="glass-panel" style="margin-bottom: 20px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; margin-bottom: 20px;">
+            <h3>Datos Personales</h3>
+            <button class="btn-outline" style="width: auto; padding: 5px 15px;"><i class="fa-solid fa-pen"></i> Editar</button>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Nombre Completo</p>
+                <h4 id="profile-name">Cargando...</h4>
+            </div>
+            <div>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Correo Electrónico</p>
+                <h4 id="profile-email">Cargando...</h4>
+            </div>
+        </div>
+    </div>
+
+    <div class="glass-panel" id="role-specific-panel">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; margin-bottom: 20px;">
+            <h3 id="panel-title">Información de Vehículo</h3>
+            <button class="btn-outline" style="width: auto; padding: 5px 15px;"><i class="fa-solid fa-pen"></i> Editar Patente</button>
+        </div>
+        
+        <div class="vehicle-card" style="margin: 0;">
+            <i class="fa-solid fa-car-side fa-2x" style="color: var(--primary);"></i>
+            <div>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Patente Registrada</p>
+                <h3 id="profile-plate" style="letter-spacing: 2px;">XXXX-00</h3>
+            </div>
+        </div>
+    </div>
+</section>
